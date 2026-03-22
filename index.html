@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patricia Waiyego — Finance Transformation & AI Specialist</title>
+<meta name="description" content="Patricia Waiyego — Finance Systems Specialist, ERP Transformation Lead, AI Governance Advocate, and Founder. Based in Nairobi, open to global opportunities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ── Reset & Variables ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:       #0D0D12;
+  --paper:     #F5F2EC;
+  --cream:     #EDE9E0;
+  --gold:      #C8A96E;
+  --gold-dark: #9A7840;
+  --teal:      #0E7C7B;
+  --teal-light:#E0F4F4;
+  --coral:     #E05C3A;
+  --coral-light:#FDF0EC;
+  --mid:       #3D3A35;
+  --muted:     #7A7570;
+  --border:    #D8D3C8;
+
+  --font-display: 'Syne', sans-serif;
+  --font-body:    'DM Sans', sans-serif;
+  --font-mono:    'DM Mono', monospace;
+
+  --r: 8px;
+  --r-lg: 16px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--paper); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+/* ── Nav ───────────────────────────────────────────────────── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.2rem 4rem;
+  background: rgba(245, 242, 236, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.nav-links {
+  display: flex; gap: 2rem; list-style: none;
+}
+
+.nav-links a {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--mid);
+  text-decoration: none;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(--teal); }
+
+.nav-cta {
+  background: var(--ink);
+  color: var(--paper) !important;
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--r);
+  transition: background 0.2s !important;
+}
+.nav-cta:hover { background: var(--teal) !important; color: white !important; }
+
+/* ── Hero ──────────────────────────────────────────────────── */
+#home {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 8rem 4rem 4rem;
+  gap: 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute; inset: 0; z-index: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 80% 50%, rgba(14,124,123,0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(200,169,110,0.12) 0%, transparent 60%);
+}
+
+.hero-grid-overlay {
+  position: absolute; inset: 0; z-index: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.3;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+}
+
+.hero-content { position: relative; z-index: 1; }
+
+.hero-tag {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--teal);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  padding: 0.4rem 0.9rem;
+  background: var(--teal-light);
+  border-radius: 100px;
+  border: 1px solid rgba(14,124,123,0.2);
+}
+
+.hero-tag::before {
+  content: '';
+  width: 6px; height: 6px;
+  background: var(--teal);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.3); }
+}
+
+.hero-name {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+
+.hero-name span {
+  display: block;
+  color: var(--teal);
+  -webkit-text-stroke: 2px var(--teal);
+  color: transparent;
+}
+
+.hero-title {
+  font-size: 1.15rem;
+  color: var(--mid);
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+  max-width: 480px;
+}
+
+.hero-title strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.hero-chips {
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.chip {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 100px;
+  letter-spacing: 0.04em;
+  border: 1px solid var(--border);
+  color: var(--mid);
+  background: var(--cream);
+}
+
+.chip.gold { border-color: var(--gold); color: var(--gold-dark); background: #FDF8EE; }
+.chip.teal { border-color: var(--teal); color: var(--teal); background: var(--teal-light); }
+.chip.coral { border-color: var(--coral); color: var(--coral); background: var(--coral-light); }
+
+.hero-actions {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.85rem 1.8rem;
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-primary:hover { background: var(--teal); transform: translateY(-2px); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+}
+.btn-outline:hover { background: var(--ink); color: var(--paper); transform: translateY(-2px); }
+
+/* Hero visual side */
+.hero-visual {
+  position: relative; z-index: 1;
+  display: flex; flex-direction: column; gap: 1rem;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.stat-card.accent-teal { border-left: 4px solid var(--teal); }
+.stat-card.accent-gold { border-left: 4px solid var(--gold); }
+.stat-card.accent-coral { border-left: 4px solid var(--coral); }
+.stat-card.accent-ink { border-left: 4px solid var(--ink); }
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.hero-quote {
+  background: var(--ink);
+  border-radius: var(--r-lg);
+  padding: 1.5rem;
+  color: var(--paper);
+}
+
+.hero-quote p {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.hero-quote cite {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--gold);
+  font-family: var(--font-mono);
+  font-style: normal;
+  letter-spacing: 0.04em;
+}
+
+/* ── Section base ──────────────────────────────────────────── */
+section {
+  padding: 6rem 4rem;
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.75rem;
+  display: flex; align-items: center; gap: 0.75rem;
+}
+
+.section-label::after {
+  content: '';
+  flex: 0 0 40px;
+  height: 1px;
+  background: var(--teal);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+
+.section-title em {
+  font-style: normal;
+  color: var(--teal);
+}
+
+.section-sub {
+  font-size: 1.05rem;
+  color: var(--mid);
+  font-weight: 300;
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+/* ── About ─────────────────────────────────────────────────── */
+#about {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+#about .section-label { color: var(--gold); }
+#about .section-label::after { background: var(--gold); }
+#about .section-title { color: var(--paper); }
+#about .section-title em { color: var(--gold); }
+#about .section-sub { color: rgba(245,242,236,0.7); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  margin-top: 3rem;
+  align-items: start;
+}
+
+.about-text p {
+  color: rgba(245,242,236,0.8);
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+}
+
+.about-text p strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.timeline {
+  display: flex; flex-direction: column; gap: 0;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 36px; top: 28px; bottom: 0;
+  width: 1px;
+  background: rgba(200,169,110,0.3);
+}
+
+.timeline-item:last-child::before { display: none; }
+
+.timeline-year {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--gold);
+  text-align: right;
+  padding-top: 4px;
+  letter-spacing: 0.04em;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 30px; top: 6px;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--ink);
+}
+
+.timeline-content h4 {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--paper);
+  margin-bottom: 0.2rem;
+}
+
+.timeline-content p {
+  font-size: 0.82rem !important;
+  color: rgba(245,242,236,0.55) !important;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+/* ── Portfolio ─────────────────────────────────────────────── */
+#portfolio { background: var(--cream); }
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.case-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.case-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(0,0,0,0.1);
+}
+
+.case-card-header {
+  padding: 1.5rem 1.5rem 1rem;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;
+}
+
+.case-num {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--border);
+  line-height: 1;
+}
+
+.case-tags {
+  display: flex; flex-wrap: wrap; gap: 0.4rem;
+  justify-content: flex-end;
+}
+
+.case-tag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 100px;
+  letter-spacing: 0.04em;
+  background: var(--cream);
+  color: var(--mid);
+  border: 1px solid var(--border);
+}
+
+.case-card-body { padding: 1.5rem; }
+
+.case-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.6rem;
+  line-height: 1.3;
+}
+
+.case-summary {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 300;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+.case-metrics {
+  display: flex; gap: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.case-metric-val {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--teal);
+  line-height: 1;
+}
+
+.case-metric-label {
+  font-size: 0.68rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(13,13,18,0.85);
+  backdrop-filter: blur(8px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 2rem;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.modal-overlay.open { opacity: 1; pointer-events: all; }
+
+.modal {
+  background: var(--paper);
+  border-radius: var(--r-lg);
+  max-width: 680px; width: 100%;
+  max-height: 85vh; overflow-y: auto;
+  transform: translateY(24px);
+  transition: transform 0.3s;
+}
+
+.modal-overlay.open .modal { transform: translateY(0); }
+
+.modal-header {
+  background: var(--ink);
+  padding: 2rem;
+  color: var(--paper);
+  position: sticky; top: 0;
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;
+}
+
+.modal-close {
+  background: rgba(255,255,255,0.1);
+  border: none; color: white;
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+.modal-close:hover { background: var(--coral); }
+
+.modal-body { padding: 2rem; }
+
+.par-block { margin-bottom: 1.5rem; }
+
+.par-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  border-radius: 100px;
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  font-weight: 500;
+}
+
+.par-problem .par-label { background: #FDECEA; color: #C0392B; }
+.par-approach .par-label { background: #FFF8E1; color: #92600A; }
+.par-result .par-label { background: #E8F5EE; color: #1A7A4A; }
+
+.par-text {
+  font-size: 0.9rem;
+  color: var(--mid);
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+/* ── Blog ──────────────────────────────────────────────────── */
+#blog { background: var(--paper); }
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.blog-card {
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  display: block;
+  color: inherit;
+}
+
+.blog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+}
+
+.blog-card-img {
+  height: 180px;
+  background: var(--ink);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  color: rgba(255,255,255,0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.blog-card-img.teal-bg { background: var(--teal); }
+.blog-card-img.gold-bg { background: var(--gold-dark); }
+.blog-card-img.coral-bg { background: var(--coral); }
+
+.blog-pillar {
+  position: absolute; bottom: 1rem; left: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.8);
+  background: rgba(0,0,0,0.3);
+  padding: 0.3rem 0.7rem;
+  border-radius: 100px;
+}
+
+.blog-card-body { padding: 1.5rem; }
+
+.blog-date {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.6rem;
+}
+
+.blog-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+  margin-bottom: 0.6rem;
+}
+
+.blog-excerpt {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+.blog-read-more {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--teal);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ── Impact ────────────────────────────────────────────────── */
+#impact {
+  background: var(--teal);
+  color: white;
+}
+
+#impact .section-label { color: rgba(255,255,255,0.6); }
+#impact .section-label::after { background: rgba(255,255,255,0.4); }
+#impact .section-title { color: white; }
+#impact .section-title em { color: var(--gold); }
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-top: 3rem;
+  align-items: center;
+}
+
+.impact-text p {
+  color: rgba(255,255,255,0.8);
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.impact-text strong { color: white; font-weight: 500; }
+
+.impact-values {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+
+.impact-val-card {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--r);
+  padding: 1.2rem 1.5rem;
+  display: flex; align-items: flex-start; gap: 1rem;
+}
+
+.impact-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.impact-val-title {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.25rem;
+}
+
+.impact-val-desc {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.7);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+/* ── Contact ───────────────────────────────────────────────── */
+#contact { background: var(--cream); }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  margin-top: 3rem;
+}
+
+.contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+
+.contact-item {
+  display: flex; align-items: flex-start; gap: 1rem;
+  padding: 1.2rem;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+}
+
+.contact-icon {
+  width: 40px; height: 40px;
+  border-radius: var(--r);
+  background: var(--teal-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.contact-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.2rem;
+}
+
+.contact-value {
+  font-size: 0.9rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.contact-form {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.form-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--mid);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.form-input, .form-textarea {
+  padding: 0.8rem 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: white;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.form-input:focus, .form-textarea:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(14,124,123,0.1);
+}
+
+.form-textarea { min-height: 120px; resize: vertical; }
+
+/* ── Footer ────────────────────────────────────────────────── */
+footer {
+  background: var(--ink);
+  color: rgba(245,242,236,0.5);
+  padding: 2rem 4rem;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 1rem;
+}
+
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--paper);
+}
+
+.footer-links {
+  display: flex; gap: 1.5rem; list-style: none;
+}
+
+.footer-links a {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(245,242,236,0.5);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover { color: var(--gold); }
+
+.footer-copy {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+}
+
+/* ── Animations ────────────────────────────────────────────── */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Responsive ────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  nav { padding: 1rem 1.5rem; }
+  .nav-links { display: none; }
+  #home { grid-template-columns: 1fr; padding: 7rem 1.5rem 3rem; gap: 2.5rem; }
+  section { padding: 4rem 1.5rem; }
+  .about-grid, .impact-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  footer { padding: 2rem 1.5rem; flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a href="#home" class="nav-logo">Patricia Waiyego</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#impact">Impact</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">Open to global opportunities · Nairobi, Kenya</div>
+    <h1 class="hero-name">
+      Patricia<br>
+      <span>Waiyego</span>
+    </h1>
+    <p class="hero-title">
+      <strong>Finance Transformation Specialist</strong> & <strong>AI Governance Advocate</strong> — turning complex systems into clean, intelligent operations that actually work.
+    </p>
+    <div class="hero-chips">
+      <span class="chip teal">SAP FI-CO</span>
+      <span class="chip teal">ERP Transformation</span>
+      <span class="chip gold">Power BI</span>
+      <span class="chip gold">Power Automate</span>
+      <span class="chip coral">AI Governance</span>
+      <span class="chip">PRINCE2 Agile</span>
+      <span class="chip">ISO 27001</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn btn-primary">View My Work ↓</a>
+      <a href="Patricia_Waiyego_CV.pdf" class="btn btn-outline" download>Download CV</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="stat-grid">
+      <div class="stat-card accent-teal">
+        <div class="stat-value">5+</div>
+        <div class="stat-label">Years in Finance<br>Transformation</div>
+      </div>
+      <div class="stat-card accent-gold">
+        <div class="stat-value">96%</div>
+        <div class="stat-label">ERP Data Migration<br>Success Rate</div>
+      </div>
+      <div class="stat-card accent-coral">
+        <div class="stat-value">60%</div>
+        <div class="stat-label">Reduction in Manual<br>Finance Requests</div>
+      </div>
+      <div class="stat-card accent-ink">
+        <div class="stat-value">45s</div>
+        <div class="stat-label">Onboarding Time<br>(was 15 minutes)</div>
+      </div>
+    </div>
+    <div class="hero-quote">
+      <p>"I fix the systems that everyone complains about but nobody touches — and I make sure the fix actually lasts."</p>
+      <cite>— Patricia Waiyego, Finance Systems Specialist</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="section-label">About Me</div>
+  <h2 class="section-title">CS graduate who accidentally<br>fell into <em>Finance Transformation</em></h2>
+  <p class="section-sub">And never looked back.</p>
+
+  <div class="about-grid">
+    <div class="about-text fade-up">
+      <p>I have a background in <strong>Computer Science and Mathematics</strong>. I was more comfortable writing SQL queries than reading a balance sheet. Then one day at KPMG, I was handed the keys to a not-so-functional ERP system — one that wasn't serving the business, let alone Finance.</p>
+      <p>That was the beginning. Five years later, I have led <strong>cloud ERP migrations, billing overhauls, Power BI dashboards for C-suites, and automation workflows</strong> that have saved hundreds of hours of manual work. I understand both the accounting logic and the system architecture — which is rare, and it's what makes the difference.</p>
+      <p>I am currently completing a <strong>Master's in Data Science and AI</strong> with a focus on AI Governance, and I write about finance technology, automation ethics, and enterprise systems at <strong>ThatCorporateTechGirlie</strong>.</p>
+      <p>I am based in Nairobi and actively exploring <strong>global opportunities</strong> in Finance Technology consulting — UK, Europe, and the Middle East.</p>
+    </div>
+
+    <div class="timeline fade-up">
+      <div class="timeline-item">
+        <div class="timeline-year">2025</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h4>MSc Data Science & AI</h4>
+          <p>EU Global / European Business Institute of Luxembourg — AI Governance, ML, Data Analytics</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2023</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h4>Finance Transformation Analyst (Secondment)</h4>
+          <p>KPMG Africa Projects — P2P, R2R, Shared Services transformation</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2022</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h4>Co-Founded Dada Mwenzangu</h4>
+          <p>Social enterprise — menstrual health access & AI ethics advocacy in East Africa</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2020</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h4>Finance Systems Specialist</h4>
+          <p>KPMG East Africa — ERP transformation, Power Platform, SAP FI-CO</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2018</div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h4>BSc Computer Science & Mathematics</h4>
+          <p>Technical University of Mombasa</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PORTFOLIO ── -->
+<section id="portfolio">
+  <div class="section-label">Work Portfolio</div>
+  <h2 class="section-title">Real projects. <em>Real results.</em><br>No fluff.</h2>
+  <p class="section-sub">Five case studies drawn directly from my work at KPMG East Africa. Click any card to read the full Problem → Approach → Result breakdown.</p>
+
+  <div class="portfolio-grid">
+
+    <div class="case-card fade-up" onclick="openModal('cs1')">
+      <div class="case-card-header">
+        <div class="case-num">01</div>
+        <div class="case-tags">
+          <span class="case-tag">ERP Migration</span>
+          <span class="case-tag">Change Management</span>
+        </div>
+      </div>
+      <div class="case-card-body">
+        <div class="case-title">Cloud ERP Migration & Financial Year-End Transition</div>
+        <div class="case-summary">Led full migration from on-premises to cloud ERP — simultaneously changing the organisation's financial year-end date. Delivered in 2 months with zero data loss.</div>
+        <div class="case-metrics">
+          <div><div class="case-metric-val">2mo</div><div class="case-metric-label">Full delivery</div></div>
+          <div><div class="case-metric-val">0</div><div class="case-metric-label">Data loss</div></div>
+          <div><div class="case-metric-val">100%</div><div class="case-metric-label">On schedule</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card fade-up" onclick="openModal('cs2')">
+      <div class="case-card-header">
+        <div class="case-num">02</div>
+        <div class="case-tags">
+          <span class="case-tag">Data Migration</span>
+          <span class="case-tag">🏆 Shine Award</span>
+        </div>
+      </div>
+      <div class="case-card-body">
+        <div class="case-title">ERP Data Migration — 96% First-Pass Success Rate</div>
+        <div class="case-summary">Business Process Lead for a complex financial data migration. Designed the cleansing framework, validation logic, and exception management process. Recognised with KPMG Shine Award.</div>
+        <div class="case-metrics">
+          <div><div class="case-metric-val">96%</div><div class="case-metric-label">Success rate</div></div>
+          <div><div class="case-metric-val">0</div><div class="case-metric-label">Data loss</div></div>
+          <div><div class="case-metric-val">🏆</div><div class="case-metric-label">Shine Award</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card fade-up" onclick="openModal('cs3')">
+      <div class="case-card-header">
+        <div class="case-num">03</div>
+        <div class="case-tags">
+          <span class="case-tag">Power Automate</span>
+          <span class="case-tag">Automation</span>
+        </div>
+      </div>
+      <div class="case-card-body">
+        <div class="case-title">Staff Onboarding Automation: 15 Minutes → 45 Seconds</div>
+        <div class="case-summary">Mapped a 15-minute manual ERP onboarding process, identified 90% rule-based steps, and built a Power Automate workflow that reduced processing time by 95%.</div>
+        <div class="case-metrics">
+          <div><div class="case-metric-val">95%</div><div class="case-metric-label">Time reduction</div></div>
+          <div><div class="case-metric-val">45s</div><div class="case-metric-label">New time</div></div>
+          <div><div class="case-metric-val">~0</div><div class="case-metric-label">Error rate</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card fade-up" onclick="openModal('cs4')">
+      <div class="case-card-header">
+        <div class="case-num">04</div>
+        <div class="case-tags">
+          <span class="case-tag">Power BI</span>
+          <span class="case-tag">C-Suite Delivery</span>
+        </div>
+      </div>
+      <div class="case-card-body">
+        <div class="case-title">Power BI Finance Dashboard for Executive Committee</div>
+        <div class="case-summary">Requirements-first approach: interviewed each ExCo member before touching the data. Built a real-time KPI dashboard that replaced manual monthly reporting packs entirely.</div>
+        <div class="case-metrics">
+          <div><div class="case-metric-val">ExCo</div><div class="case-metric-label">Primary user</div></div>
+          <div><div class="case-metric-val">Live</div><div class="case-metric-label">Since 2022</div></div>
+          <div><div class="case-metric-val">3×</div><div class="case-metric-label">Expanded</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card fade-up" onclick="openModal('cs5')">
+      <div class="case-card-header">
+        <div class="case-num">05</div>
+        <div class="case-tags">
+          <span class="case-tag">ERP Config</span>
+          <span class="case-tag">Compliance</span>
+        </div>
+      </div>
+      <div class="case-card-body">
+        <div class="case-title">ERP Billing Overhaul: Multi-Client Invoicing & Compliance</div>
+        <div class="case-summary">Redesigned the ERP billing methodology to support multi-client invoicing under a new revenue recognition model. Live on day one of the new financial year. Full compliance achieved.</div>
+        <div class="case-metrics">
+          <div><div class="case-metric-val">3mo</div><div class="case-metric-label">Delivery</div></div>
+          <div><div class="case-metric-val">100%</div><div class="case-metric-label">Compliance</div></div>
+          <div><div class="case-metric-val">Day 1</div><div class="case-metric-label">Go-live</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── BLOG ── -->
+<section id="blog">
+  <div class="section-label">ThatCorporateTechGirlie</div>
+  <h2 class="section-title">Writing at the edge of<br><em>finance & technology</em></h2>
+  <p class="section-sub">Practical, opinionated writing on ERP transformation, AI governance, Power Platform, and careers in tech finance. For the practitioner who wants substance, not fluff.</p>
+
+  <div class="blog-grid">
+    <a href="https://thatcorporatetechgirlie.wordpress.com/2025/05/14/how-i-accidentally-broke-into-finance-transformation-and-never-looked-back/" target="_blank" class="blog-card fade-up">
+      <div class="blog-card-img teal-bg">
+        FINANCE
+        <span class="blog-pillar">Finance Transformation</span>
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-date">14 May 2025</div>
+        <div class="blog-title">How I Accidentally Broke Into Finance Transformation (and Never Looked Back)</div>
+        <div class="blog-excerpt">The story of being handed a broken ERP system and choosing to fix it — and how that one decision changed everything.</div>
+        <div class="blog-read-more">Read article →</div>
+      </div>
+    </a>
+
+    <a href="https://thatcorporatetechgirlie.wordpress.com/2025/05/03/back-to-school/" target="_blank" class="blog-card fade-up">
+      <div class="blog-card-img gold-bg">
+        AI
+        <span class="blog-pillar">Career & Education</span>
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-date">3 May 2025</div>
+        <div class="blog-title">Back to School?</div>
+        <div class="blog-excerpt">Why I went back to do a Master's in Data Science and AI — and the 100% scholarship opportunity that made it happen.</div>
+        <div class="blog-read-more">Read article →</div>
+      </div>
+    </a>
+
+    <a href="https://thatcorporatetechgirlie.wordpress.com/2023/10/27/microsofts-low-code-no-code-platform/" target="_blank" class="blog-card fade-up">
+      <div class="blog-card-img coral-bg">
+        LCNC
+        <span class="blog-pillar">Power Platform</span>
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-date">27 Oct 2023</div>
+        <div class="blog-title">Microsoft's Low Code No Code Platform</div>
+        <div class="blog-excerpt">Why Power Platform might be the most important tool your finance team isn't using — and how citizen developers are changing everything.</div>
+        <div class="blog-read-more">Read article →</div>
+      </div>
+    </a>
+  </div>
+
+  <div style="margin-top: 2.5rem; text-align: center;">
+    <a href="https://thatcorporatetechgirlie.wordpress.com" target="_blank" class="btn btn-outline">Visit the Blog →</a>
+  </div>
+</section>
+
+<!-- ── IMPACT ── -->
+<section id="impact">
+  <div class="section-label">Social Impact</div>
+  <h2 class="section-title">Technology should work<br>for <em>everyone</em></h2>
+
+  <div class="impact-grid">
+    <div class="impact-text fade-up">
+      <p>In 2022, I co-founded <strong>Dada Mwenzangu</strong> — a social enterprise focused on two things that I believe are deeply connected: <strong>menstrual health access</strong> for women and girls in marginalised communities across East Africa, and <strong>AI ethics advocacy</strong> that ensures the technology being built for Africa is built responsibly.</p>
+      <p>The name means <em>"my fellow sister"</em> in Swahili. It reflects the spirit of the project — showing up for each other, practically and without fanfare.</p>
+      <p>Through my work in AI Governance — including my <strong>Securiti AI Security Certification</strong> and my research into the EU AI Act and NIST Framework — I advocate for technology policy that centres the people most affected by algorithmic decisions, not just the people building the systems.</p>
+      <a href="mailto:waiyegopatricia@gmail.com" class="btn btn-primary" style="margin-top: 1rem; display: inline-flex;">Get in Touch →</a>
+    </div>
+
+    <div class="impact-values fade-up">
+      <div class="impact-val-card">
+        <div class="impact-icon">🌍</div>
+        <div>
+          <div class="impact-val-title">Dada Mwenzangu</div>
+          <div class="impact-val-desc">Emergency menstrual health access for women and girls in marginalised communities across Kenya and East Africa.</div>
+        </div>
+      </div>
+      <div class="impact-val-card">
+        <div class="impact-icon">🤖</div>
+        <div>
+          <div class="impact-val-title">AI Ethics Advocacy</div>
+          <div class="impact-val-desc">Advocating for responsible AI development that considers the communities most affected — particularly in African development contexts.</div>
+        </div>
+      </div>
+      <div class="impact-val-card">
+        <div class="impact-icon">✍🏾</div>
+        <div>
+          <div class="impact-val-title">ThatCorporateTechGirlie</div>
+          <div class="impact-val-desc">Writing to demystify finance technology for practitioners who weren't handed a playbook — especially women navigating the intersection of tech and corporate Africa.</div>
+        </div>
+      </div>
+      <div class="impact-val-card">
+        <div class="impact-icon">🎓</div>
+        <div>
+          <div class="impact-val-title">Knowledge Sharing</div>
+          <div class="impact-val-desc">Training, L&D programmes, and Power Platform workshops delivered to finance professionals across East Africa.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="section-label">Get in Touch</div>
+  <h2 class="section-title">Let's build something<br><em>worth building</em></h2>
+  <p class="section-sub">Whether you're hiring, collaborating, or just want to talk finance transformation — I'm always open to a good conversation.</p>
+
+  <div class="contact-grid">
+    <div class="contact-info fade-up">
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-value">waiyegopatricia@gmail.com</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-label">Phone / WhatsApp</div>
+          <div class="contact-value">+254 796 943 172</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Nairobi, Kenya · Open to Global Relocation</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✈️</div>
+        <div>
+          <div class="contact-label">Visa</div>
+          <div class="contact-value">Open to UK Skilled Worker, EU Blue Card, GCC sponsorship</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✍🏾</div>
+        <div>
+          <div class="contact-label">Blog</div>
+          <div class="contact-value">thatcorporatetechgirlie.wordpress.com</div>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form fade-up" onsubmit="handleSubmit(event)">
+      <div class="form-group">
+        <label class="form-label">Your Name</label>
+        <input type="text" class="form-input" placeholder="Jane Smith" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <input type="email" class="form-input" placeholder="jane@company.com" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Subject</label>
+        <input type="text" class="form-input" placeholder="Job opportunity / Collaboration / Just saying hi">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" placeholder="Tell me what you're working on..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message →</button>
+    </form>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-brand">Patricia Waiyego</div>
+  <ul class="footer-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© 2025 Patricia Waiyego · Nairobi, Kenya</div>
+</footer>
+
+<!-- ── MODALS ── -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal" id="modal-box">
+    <div class="modal-header" id="modal-header">
+      <div>
+        <div style="font-family:'DM Mono',monospace;font-size:0.7rem;color:rgba(200,169,110,0.8);letter-spacing:0.08em;margin-bottom:0.4rem;" id="modal-meta"></div>
+        <div style="font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:white;line-height:1.2;" id="modal-title"></div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+const caseData = {
+  cs1: {
+    meta: "Case Study 01  ·  ERP Implementation  ·  Change Management  ·  Jan–Feb 2021",
+    title: "Cloud ERP Migration & Financial Year-End Transition",
+    problem: "The existing on-premises ERP was failing Finance operations — slow, unreliable, and incompatible with the firm's new financial year-end requirement. Any downtime or data loss during migration would compromise financial reporting and audit readiness.",
+    approach: "Led the full end-to-end migration — audited the source system, designed a phased cutover plan, ran parallel systems during transition, managed the simultaneous year-end changeover, developed stakeholder communications at each stage, and personally ran UAT across all critical finance workflows.",
+    result: "Delivered in 2 months with zero data loss and zero unplanned downtime. Financial year-end successfully transitioned on schedule. Reports that previously took hours now generated in minutes."
+  },
+  cs2: {
+    meta: "Case Study 02  ·  Data Migration  ·  Business Process Lead  ·  Apr 2022–Present",
+    title: "ERP Data Migration — 96% First-Pass Success Rate",
+    problem: "Years of financial data to migrate to a new ERP, with significant data quality issues in the source system including duplicate records, inconsistent coding, and unmapped account structures. Any errors would compromise financial reporting and audit readiness.",
+    approach: "Business Process Lead for the full programme. Conducted a complete data audit, developed a cleansing framework, designed mapping logic between old and new system structures, built a 14-dimension validation testing framework, and created a structured exception management process.",
+    result: "96% first-pass success rate — compared to an industry standard of 80–85%. Zero data loss. Awarded the KPMG Shine Award for exceptional performance. The new ERP launched with a clean, accurate data foundation that continues to support reporting today."
+  },
+  cs3: {
+    meta: "Case Study 03  ·  Power Automate  ·  Process Automation  ·  2022",
+    title: "Staff Onboarding Automation: 15 Minutes → 45 Seconds",
+    problem: "15-minute manual ERP onboarding process per new joiner consuming hundreds of Finance hours annually, with inconsistency and human error causing downstream issues in cost allocation and project billing.",
+    approach: "Mapped the full end-to-end process, identified 90% of steps as fully rule-based. Built a Power Automate workflow connecting the HR system trigger to automated actions across ERP, access provisioning, and finance configuration — with validation checkpoints and exception handling. Tested across 30 scenarios before go-live.",
+    result: "Processing time reduced from 15 minutes to 45 seconds — a 95% reduction. Error rate dropped to near zero. Hundreds of Finance hours per year redirected to higher-value work. The automation has run reliably since launch."
+  },
+  cs4: {
+    meta: "Case Study 04  ·  Power BI  ·  C-Suite Stakeholder Management  ·  Dec 2022–Present",
+    title: "Power BI Finance Dashboard for Executive Committee",
+    problem: "ExCo receiving manually compiled reporting packs — inconsistent, always one cycle behind, and taking the Finance team days to produce. No single source of truth for key performance indicators.",
+    approach: "Interviewed each ExCo member first to map decision-making needs before touching the data. Connected SAP back-end data sources, designed the data model, built the dashboard with drill-down capability and mobile responsiveness. Ran three rounds of user testing with ExCo before launch.",
+    result: "Real-time KPI visibility for all ExCo members. Manual reporting eliminated entirely. Dashboard still in active use and has been expanded twice since launch. Described by a Partner as 'the clearest view of the firm's performance we have ever had.'"
+  },
+  cs5: {
+    meta: "Case Study 05  ·  ERP Configuration  ·  Finance & Compliance  ·  Dec 2024–Mar 2025",
+    title: "ERP Billing Overhaul: Multi-Client Invoicing & Compliance",
+    problem: "New revenue recognition model incompatible with existing ERP billing setup — Finance relying on manual adjustments that created audit risk. Deadline fixed at financial year-end with no option to delay.",
+    approach: "Led discovery with Finance, Legal, and business lines. Designed multi-client invoicing solution within existing ERP architecture, configured new revenue recognition rules, built reconciliation checks, ran parallel testing across representative engagements before cutover.",
+    result: "Live on day one of the new financial year. Full compliance achieved across all engagement types. Manual workarounds eliminated. Delivered in 3 months across Finance, IT, Legal, and operations."
+  }
+};
+
+function openModal(id) {
+  const d = caseData[id];
+  document.getElementById('modal-meta').textContent = d.meta;
+  document.getElementById('modal-title').textContent = d.title;
+  document.getElementById('modal-body').innerHTML = `
+    <div class="par-block par-problem">
+      <span class="par-label">The Problem</span>
+      <p class="par-text">${d.problem}</p>
+    </div>
+    <div class="par-block par-approach">
+      <span class="par-label">The Approach</span>
+      <p class="par-text">${d.approach}</p>
+    </div>
+    <div class="par-block par-result">
+      <span class="par-label">The Result</span>
+      <p class="par-text">${d.result}</p>
+    </div>
+  `;
+  document.getElementById('modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(e) {
+  if (!e || e.target === document.getElementById('modal-overlay') || e.target.classList.contains('modal-close')) {
+    document.getElementById('modal-overlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+}
+
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  btn.textContent = '✓ Message sent! I\'ll be in touch soon.';
+  btn.style.background = '#1A7A4A';
+  setTimeout(() => {
+    btn.textContent = 'Send Message →';
+    btn.style.background = '';
+    e.target.reset();
+  }, 4000);
+}
+
+// Intersection Observer for fade-up
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// Keyboard close modal
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeModal({ target: document.getElementById('modal-overlay') });
+});
+</script>
+</body>
+</html>
